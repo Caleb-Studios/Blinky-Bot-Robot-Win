@@ -57,7 +57,7 @@ use wasd. its like a game now
 
 
 
-We’re not just trying to copy V360 Pro — we’re trying to **replace it**.
+
 
 This project focuses on:
 - Reliability
