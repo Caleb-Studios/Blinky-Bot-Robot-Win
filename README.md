@@ -4,7 +4,9 @@
 # ITS HERE!!!!!!!
 
 ---
-it has olny been tested with the blinky bot pro, The release date is tomorrow!!!!!!!!!!!!!!!!!!
+it has olny been tested with the blinky bot pro,
+
+# The release date is tomorrow!!!!!!!!!!!!!!!!!!
 
 ---
 
