@@ -3,13 +3,13 @@
 
 Q: how will i run it do i need anything like python?
 
-A: no, we will compile it into a EXE
+A: no, i will compile it into a EXE
 
 ---
 
 Q: i dont trust you.
 
-A: we will include the source code for free.
+A: i will include the source code for free.
 
 ---
 
