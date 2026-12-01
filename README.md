@@ -6,6 +6,8 @@
 ---
 it has olny been tested with the blinky bot pro..
 
+it will release soon
+
 
 ---
 
