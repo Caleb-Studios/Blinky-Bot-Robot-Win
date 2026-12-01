@@ -1,7 +1,7 @@
 # V360 Pro (blinky bot app) — PC Alternative
 
 
-#ITS HERE!!!!!!!
+# ITS HERE!!!!!!!
 
 ---
 it has olny been tested with the blinky bot pro, The release date is tomorrow!!!!!!!!!!!!!!!!!!
