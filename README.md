@@ -4,9 +4,8 @@
 # ITS HERE!!!!!!!
 
 ---
-it has olny been tested with the blinky bot pro,
+it has olny been tested with the blinky bot pro..
 
-# The release date is tomorrow!!!!!!!!!!!!!!!!!!
 
 ---
 
@@ -71,9 +70,6 @@ This project is an independent alternative and is not affiliated with the origin
 
 ---
 
-## Status
-
-In Development  
 
 ---
 
